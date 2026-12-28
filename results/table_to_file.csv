@@ -1,0 +1,34 @@
+item,content,file,script,sha256
+Table 3,"Classical models, macro-F1 and accuracy (seeds 11 to 55)",results/gpu_seed11/table_main.csv,01_classical.py; 02_summary.py,bed1352a47f9aff4043948f85b8184a8fa8415808d8e164a9c86f6d519d5573c
+Table 3,"Classical models, SD over partitions (computed from predictions)",results/gpu_seed11/predictions/oof_classical.npz,01_classical.py,de0f32c4f695e23a3ad2a10745e1fa8ac6a4241ca97b34d15b9ed92ce043b6be
+Table 3,"Classical models, weighted F1",results/gpu_seed11/weighted_f1.csv,21_interactions.py,6433b78280ff04b715f295bbe4ff4870d9db1ddaee7a3306aaa85f3e4cb4286a
+Tables 3 and 5,"Transformers and ensembles, scores per seed",results/gpu_seeds_22_33/skor_per_seed.csv,22_seeds.py; 23_seed_summary.py,c6594514da81caa47e08bce33f1587504862fb48907a117f342bf3096aca4b08
+Tables 3 and 5,"Transformers and ensembles, mean and SD",results/gpu_seeds_22_33/ringkasan_seed.csv,23_seed_summary.py,ac6c5a7d0454e8e2a1052ce65d2c1e6644b4dfa85078ed0ac6c071b49a53584d
+Table 4,"Differences, seed 11 (encoders against the SVM)",results/gpu_seed11/encoder.json,10_encoder_eval.py,f63724f63b5a491e40ed9f85144e9a23d3c008701d712aad9aa9b46bf12a9876
+Table 4,"Differences, seed 11 (stack, emotion)",results/gpu_seed11/stack_emotion.json,19_stacking.py,6d948ca40754249ba4edb204646a307a1f03b73e2c553a51f8d359d30b3cf643
+Table 4,"Differences, seed 11 (stack, sentiment)",results/gpu_seed11/stack_sentiment.json,19_stacking.py,ed1e20570c6b3994ffcf3a9e90109cb1d64da73484ecf5ca8c1c368a5b293bdf
+Table 4,"Differences, mean of seeds 22 and 33",results/gpu_seeds_22_33/ringkasan_seed.json,23_seed_summary.py,4ee5557168319c1dccf66e02c389587824596d382b0d935bb517eb11577bbe10
+Table 5,Reference scores and classical models,results/gpu_seed11/table_main.csv,02_summary.py,bed1352a47f9aff4043948f85b8184a8fa8415808d8e164a9c86f6d519d5573c
+Table 6,Consistency on identical texts,results/gpu_seed11/label_consistency.csv,08_extra.py,21e092c4c7dfd8aad5e24ca3a6b78b8fb5ce328a5b9f8ac3ca29c46664fbcd8a
+Table 7,Explicit markers by emotion label,results/gpu_seed11/fear_markers.csv,05_fear.py,e162acd9be1684db452c8477bab15dcd0b8471021222eb451db043e40dddc7de
+Table 8,Large collection,results/gpu_seed11/big_eval.json,15_big_eval.py,81aa41f9a48692a375fed87f3e4a63232c1acbee3b24a89ea923d20d26ba8abc
+Table 8,"Small collection, SVM",results/gpu_seed11/transfer.csv,04_transfer.py,e95a6270825c3a9fec90a4688990530b41a570fc681b76ac4eb9f1f16698d961
+"Text, RQ1",IndoBERT with augmentation before the split,results/gpu_seeds_22_33/kebocoran_indobert.csv,22_seeds.py; 23_seed_summary.py,637848fd38051ff4828bddae492228f987d5e66feee65c5992d63d5bdb0a1217
+"Text, RQ1",Word interactions,results/gpu_seed11/interactions.csv,21_interactions.py,bee44161704015b8edd11fbabecf6531bc22d4235111c23138ce7ba885cad9a2
+"Text, RQ1",CPU and GPU runs of the same code,results/cpu_seed11/stack_emotion.json,19_stacking.py,ef4dc01e10171d6dd62ac75d94f23bb04831e4e4dc0ec84c6618b4062b0b4f64
+"Text, RQ2",Polarity recovered from emotion predictions,results/gpu_seeds_22_33/polarity_from_emotion.csv,24_seed_extra.py,8a22d00d4fb69e24b6ce6b70b35fb364d39d4899cbb51c0e430648f10c162ff5
+"Text, RQ3",Transfer of the stack,results/gpu_seed11/stack_transfer.json,20_stack_transfer.py,3647e00c3420f2312ea7cb917f955bc6a3cb36494b5364c8777e692bdf7e1ff8
+Fig 2,Protocol comparison,results/gpu_seed11/protocol.csv,03_protocol.py,29ee3bea8fb705e9568f5ce873b888ed6a199eeb63e7ed06ae80ac74e7d22526
+Fig 2,Copies kept with their source,results/gpu_seed11/leak_control.csv,03b_leak_control.py,06a2c3a9e9e34c0bb8d8407cf8e4d0ed3ff8f4ab6aee7fd11df32f328f32cc2b
+Fig 5,Threshold adaptation,results/gpu_seed11/big_adapt.csv,16_big_adapt.py,0d971af1a0ac7951d1fca4e668ca0c6f6c44fba9a9b0d9044b46be5226382fa6
+Fig 5,Learning curve of the local SVM,results/gpu_seed11/big_indomain.csv,17_big_indomain.py,296b0270c7c9b7d53bd831b8e11e8dee98b32d77aaeaf013e63637966f0f8504
+S1 Table,Fold composition,results/gpu_seed11/fold_composition.csv,21_interactions.py,644a75803f659ba0b9118be6eb3963bedbeeea303d279afc944a0348f7760239
+S3 Table,Selected parameters,results/gpu_seed11/classical_params.csv,01_classical.py,eaf5050c8d1f2c2b7d6875a92e0cb35c2cebbc8c9984ba37ebdea859d517b044
+S4 Table,Largest coefficients,results/gpu_seed11/terms.csv,05_fear.py,3c5d962ca9b2f3fc2644d9ffb773b8788c11e7e80ca4bb0d48ccd40659b3f299
+S5 Table,"Scores with intervals, seeds 22 and 33",results/gpu_seeds_22_33/per_partition_ci.csv,24_seed_extra.py,cf55251497eb0b7c66d2002963a050415821245883c61723b3eede817772aaea
+All,Fold of every review for each seed,results/folds.csv,common.py,712f627b99083d7214cd4d77d6c487975b9494425f24ff325c11fbdedbce52de
+Fig 1,Image,figures/fig1_corpus_sampling.png,09_figures.py,edf37ead1119bb57a0ea85c25ad3c609a8051718f4bd6814ff1ea7a5594f0c04
+Fig 2,Image,figures/fig2_protocol.png,09_figures.py,09176b9e89e979986d4a6108345145a8b1b357015e1246d58122a26a92070de2
+Fig 3,Image,figures/fig3_confusion.png,09_figures.py,a0671f36664036be12a9d58a6dde1c2f81329aaf266efcbbf79326457df82c1b
+Fig 4,Image,figures/fig4_precision_recall.png,09_figures.py,213f19931b436249869abc695cfcc58b8234cbb9fcf0512e4d5eb13202d4d937
+Fig 5,Image,figures/fig5_label_budget.png,09_figures.py,113d5fbe09f707f97108c91486309f030943e7ab83d731fe7af042e79f35f8c8

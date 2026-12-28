@@ -1,0 +1,55 @@
+
+Kebocoran IndoBERT (augmentasi sebelum pembagian acak)
+fold  macroF1  accuracy
+   1   0.8238    0.8238
+   2   0.8191    0.8181
+   3   0.8286    0.8284
+   4   0.8187    0.8187
+   5   0.8324    0.8319
+ all   0.8245    0.8242
+
+Skor macro-F1 per seed
+seed                    11      22      33
+task      model                           
+emotion   average   0.6755  0.6770  0.6767
+          indobert  0.6634  0.6622  0.6542
+          indolem   0.6475  0.6362  0.6532
+          stack     0.6741  0.6674  0.6739
+          svm       0.6208  0.6276  0.6205
+          xlmr      0.6676  0.6603  0.6642
+sentiment average   0.9777  0.9791  0.9777
+          indobert  0.9766  0.9768  0.9777
+          stack     0.9800  0.9783  0.9779
+          svm       0.9596  0.9592  0.9609
+          xlmr      0.9726  0.9745  0.9711
+
+Rata-rata dan simpangan baku
+                    macroF1_mean  macroF1_std  accuracy_mean  accuracy_std  n_seeds
+task      model                                                                    
+emotion   average         0.6764       0.0008         0.7020        0.0012        3
+          indobert        0.6599       0.0050         0.6891        0.0043        3
+          indolem         0.6457       0.0087         0.6698        0.0086        3
+          stack           0.6718       0.0038         0.7040        0.0042        3
+          svm             0.6230       0.0040         0.6550        0.0034        3
+          xlmr            0.6640       0.0037         0.6884        0.0037        3
+sentiment average         0.9782       0.0008         0.9782        0.0008        3
+          indobert        0.9770       0.0006         0.9771        0.0006        3
+          stack           0.9788       0.0011         0.9788        0.0011        3
+          svm             0.9599       0.0009         0.9601        0.0009        3
+          xlmr            0.9727       0.0017         0.9728        0.0017        3
+
+Selisih emotion (rata-rata seed [22, 33], interval 95%)
+  indobert - svm       macro-F1 +0.0341 [+0.0228, +0.0461]  akurasi +0.0320 [+0.0213, +0.0430]
+  xlmr - svm           macro-F1 +0.0381 [+0.0258, +0.0507]  akurasi +0.0310 [+0.0192, +0.0434]
+  xlmr - indobert      macro-F1 +0.0040 [-0.0066, +0.0145]  akurasi -0.0010 [-0.0107, +0.0086]
+  stack - indobert     macro-F1 +0.0125 [+0.0042, +0.0204]  akurasi +0.0143 [+0.0069, +0.0217]
+  stack - xlmr         macro-F1 +0.0084 [-0.0014, +0.0183]  akurasi +0.0154 [+0.0056, +0.0249]
+  stack - average      macro-F1 -0.0062 [-0.0137, +0.0013]  akurasi -0.0003 [-0.0075, +0.0070]
+
+Selisih sentiment (rata-rata seed [22, 33], interval 95%)
+  indobert - svm       macro-F1 +0.0172 [+0.0125, +0.0221]  akurasi +0.0171 [+0.0124, +0.0220]
+  xlmr - svm           macro-F1 +0.0127 [+0.0079, +0.0179]  akurasi +0.0126 [+0.0078, +0.0178]
+  xlmr - indobert      macro-F1 -0.0045 [-0.0077, -0.0012]  akurasi -0.0045 [-0.0077, -0.0013]
+  stack - indobert     macro-F1 +0.0009 [-0.0012, +0.0030]  akurasi +0.0009 [-0.0012, +0.0030]
+  stack - xlmr         macro-F1 +0.0053 [+0.0028, +0.0078]  akurasi +0.0053 [+0.0028, +0.0078]
+  stack - average      macro-F1 -0.0003 [-0.0022, +0.0016]  akurasi -0.0003 [-0.0022, +0.0017]

@@ -1,0 +1,4 @@
+texts,groups,reviews,groups_conflicting,pairs,pairwise_agreement,alpha,alpha_lo,alpha_hi
+all,103,238,30,195,0.764,0.684,0.596,0.772
+negative,65,145,26,109,0.67,0.464,0.299,0.599
+positive,38,93,4,86,0.884,0.819,0.649,0.956

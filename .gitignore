@@ -1,0 +1,21 @@
+# data and review texts are not redistributed
+data/
+*.pkl
+tokopedia*.csv
+PRDECT-ID*.csv
+# model weights and working folders
+models/
+scripts/out*/
+scripts/fig/
+scripts/lama11/
+*.safetensors
+*.bin
+*.msgpack
+# Python and notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+# credentials
+kaggle.json
+.env

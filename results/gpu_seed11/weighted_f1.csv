@@ -1,0 +1,11 @@
+task,model,weightedF1
+sentiment,lr_word,0.9550907773252163
+sentiment,svm_word,0.9575260538996918
+sentiment,svm_wordchar,0.9594650859296147
+sentiment,cnb_word,0.9480371860146745
+sentiment,rf_word,0.9225559648266728
+emotion,lr_word,0.6348589332412317
+emotion,svm_word,0.638107093325512
+emotion,svm_wordchar,0.6572636261018889
+emotion,cnb_word,0.6027117983757215
+emotion,rf_word,0.6102197954271045
